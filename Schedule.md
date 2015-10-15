@@ -27,9 +27,11 @@
 - authenticate user API
 
 ##4. week (16.11. - 22.11.)
-- edit meal
-- edit user
-- delete user
-- delete meal
+- edit meal API
+- edit meal view
+- edit user API
+- edit user view
+- delete user API
+- delete meal API
 
 ##5. week (23.11. - 29.11.)

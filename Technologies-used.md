@@ -13,3 +13,5 @@ To know what is going on with our distributed system we probably use the built i
 In this project we want to use JUnit and/or Spring Testing Annotions to automate testing classes, methods and the integration.
 ## Continuous Integration
 To automate the integration into our server system our team use the service of [travis-ci.org](https://travis-ci.org). Most of the testing and building will be done by this service for us.
+## Client developing
+To have access to the service we develop a Client based on Android. Therefore we use the Android SDK.

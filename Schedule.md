@@ -25,6 +25,7 @@
 - sign up view
 - create user API
 - authenticate user API
+- website for listing meals
 
 ##4. week (16.11. - 22.11.)
 - edit meal API

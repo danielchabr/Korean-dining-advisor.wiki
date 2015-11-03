@@ -20,6 +20,11 @@ data : [{...}, {...}, ...]
 - returns: JSON meal object
 - status code indicates success, 200 OK
 
+### GET /meals/{ID}/image
+- parameter: none
+- returns: image file
+- status code indicates success, 200 OK
+
 ### POST /meals
 - parameter: JSON meal object
 - returns: nothing

@@ -20,15 +20,17 @@ data : [{...}, {...}, ...]
 - returns: JSON meal object
 - status code indicates success, 200 OK
 
-### GET /meals/{ID}/image
+### POST /meals/upload
+- parameter: image file
+- returns: string url to the saved file in the format http://server:port/meals/images/{id}
+- status code indicates success, 200 OK
+
+### GET /meals/images/{id}
 - parameter: none
 - returns: image file
 - status code indicates success, 200 OK
 
-### POST /meals/upload
-- parameter: image file
-- returns: nothing
-- status code indicates success, 200 OK
+
 
 ### POST /meals
 - parameter: JSON meal object

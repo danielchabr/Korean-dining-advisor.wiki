@@ -75,3 +75,13 @@ data : [{...}, {...}, ...]
 - returns: nothing
 - logs out the user
 - status code indicates success, 200 OK
+
+## External API
+
+### POST /api/transliterate
+- parameter: {"hangul": "...."}
+- return: {"latin": "..."}
+
+### POST /api/translate
+- parameter: {"korean": "...."}
+- return: {"english": "..."}

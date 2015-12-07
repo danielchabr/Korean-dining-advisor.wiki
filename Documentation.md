@@ -25,6 +25,14 @@
 ## Class diagram
 ## Database diagram
 ## Communication of Web-APIs
+### Microsoft Bing translate API
+- provides translation from Korean to English
+- has Microsoft Translator java libriry for accessing its API
+
+### Glosbe API
+- provides transliteration from Hangul to Latin
+- request URL : https://glosbe.com/transliteration/api
+- accessed via REST API
 
 # Modification tips
 

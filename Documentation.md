@@ -11,7 +11,8 @@
 - automatically transliterate and translate Hangul name
 
 ## Demonstration
-- [Android client video](https://youtu.be/G8AE-uM5Uyc)
+- [Android client video on YouTube](https://youtu.be/G8AE-uM5Uyc)
+- [AngularJS client for listing meals](http://kda-damell.rhcloud.com/)
 
 # System architecure
 ## System architecture diagram

@@ -24,6 +24,7 @@
 ## Communication of system components
 ## Class diagram
 ## Database diagram
+![database diagram](https://cloud.githubusercontent.com/assets/4125656/11619276/3f8bbbac-9ce9-11e5-8ec2-df914057cd51.png)
 ## Communication of Web-APIs
 
 # Modification tips

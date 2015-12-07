@@ -12,8 +12,11 @@
 
 ## Demonstration
 - [Android client video on YouTube](https://youtu.be/G8AE-uM5Uyc)
+
 <img width="288" alt="screen shot 2015-12-07 at 13 42 16" src="https://cloud.githubusercontent.com/assets/3509981/11619189/6195149c-9ce8-11e5-8b12-3e2bcdfb01b4.png">
+
 - [AngularJS client for listing meals](http://kda-damell.rhcloud.com/)
+
 <img width="788" alt="screen shot 2015-12-07 at 13 43 06" src="https://cloud.githubusercontent.com/assets/3509981/11619199/85fef49c-9ce8-11e5-8038-8c8dc1176782.png">
 
 # System architecure

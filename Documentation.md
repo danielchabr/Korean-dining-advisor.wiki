@@ -41,3 +41,8 @@ All repositories and services (including external translation and transliteratio
 # Testing
 Testcase|Input|Expected Output|Actual Output
 --------|-----|---------------|-------------
+check if password password is right|"mypass"|true|true
+check if password password is wrong|"wrongpassword"|false|false
+find all Meals|getMeals("")|NotNull|NotNull
+add Meal|new Meal()|NotNull|NotNull
+compare 2 Meals with same properties|new Meal(), new Meal()|false|false

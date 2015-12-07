@@ -25,9 +25,38 @@ For an average westerner the Hangul alphabet is impossible to read without furth
 
 # System architecure
 ## System architecture diagram
-![diagram](https://cloud.githubusercontent.com/assets/14276869/11619757/d5003078-9cee-11e5-82d9-a9c62641bf70.PNG)
+![asd](https://cloud.githubusercontent.com/assets/14276869/11620006/c1310c04-9cf1-11e5-90eb-7b5a27dc18b1.PNG)
+In developing server, we use openshift server. There are Tomcat container that contain springboot application and data base. They can give and receive relevant data such as meal and user information. Springboot application receive translate service from bing api and transliterate service from glosbe api. And user can access to application through cellphone and web site.
+
 ## Communication of system components
+![component_diagram](https://cloud.githubusercontent.com/assets/14276869/11620016/d34f6c3c-9cf1-11e5-8abb-0b220013d3c0.PNG)
+
 ## Class diagram
+![api](https://cloud.githubusercontent.com/assets/14276869/11620022/f886f02e-9cf1-11e5-926e-33bf1702c962.png)
+Class Diagram(API)
+
+![controller](https://cloud.githubusercontent.com/assets/14276869/11620036/1368bf76-9cf2-11e5-8a3d-7ac9e1bea557.png)
+Class Diagram(Controller)
+
+
+![model](https://cloud.githubusercontent.com/assets/14276869/11620047/26d802d8-9cf2-11e5-97ae-b33552b73382.png)
+Class Diagram(Model)
+
+![repository](https://cloud.githubusercontent.com/assets/14276869/11620058/37149422-9cf2-11e5-99b5-1db1e997993c.gif)
+Class Diagram(Repository)
+
+
+![service](https://cloud.githubusercontent.com/assets/14276869/11620066/444c6a84-9cf2-11e5-9cab-7d4eba29ac68.gif)
+Class Diagram(Service)
+
+![util](https://cloud.githubusercontent.com/assets/14276869/11620071/5549dc9a-9cf2-11e5-95c0-80287840a524.gif)
+Class Diagram(Util)
+
+
+![entirediagram1](https://cloud.githubusercontent.com/assets/14276869/11620078/68ecb24a-9cf2-11e5-9f97-5bb5dfa061d8.png)
+Class Diagram(Entire)
+
+
 ## Database diagram
 ![database diagram](https://cloud.githubusercontent.com/assets/4125656/11619276/3f8bbbac-9ce9-11e5-8ec2-df914057cd51.png)
 ## Communication of Web-APIs

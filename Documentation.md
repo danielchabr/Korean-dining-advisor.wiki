@@ -36,6 +36,7 @@
 - accessed via REST API
 
 # Modification tips
+All repositories and services (including external translation and transliteration service) have interfaces and thus can be easily replaced with different implementations. The server exposes documented REST API which can be accessed with arbitrary client which we demonstrated by developing both Android client with full functionality and an AngularJS browser client that lists the meals.
 
 # Testing
 Testcase|Input|Expected Output|Actual Output

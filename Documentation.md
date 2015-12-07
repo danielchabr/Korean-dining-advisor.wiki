@@ -1,4 +1,14 @@
-# Features
+# Purpose and features
+
 # System architecure
-# Component diagram
-# Database diagram
+## System architecture diagram
+## Communication of system components
+## Class diagram
+## Database diagram
+## Communication of Web-APIs
+
+# Modification tips
+
+# Testing
+Testcase|Input|Expected Output|Actual Output
+--------|-----|---------------|-------------

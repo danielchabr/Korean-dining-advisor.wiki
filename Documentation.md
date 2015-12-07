@@ -1,4 +1,8 @@
 # Purpose and features
+## Purpose
+We have a first-hand experience of coming to South Korea and having trouble ordering food in Korean restaurants. Many of the restaurants offer menus only in Korean and the staff can not speak English in most cases. The Korean cuisine is very rich and tasty we would like to unlock this treasure to the many coming foreigners.
+
+For an average westerner the Hangul alphabet is impossible to read without further knowledge. Even after installing Korean keyboard on my phone and trying to translate the meals on the menu, the results very greatly unsatisfactory.
 ##Implemented features
 - search for a meal in Hangul or English
 - get a list of all meals

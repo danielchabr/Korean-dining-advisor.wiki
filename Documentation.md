@@ -21,6 +21,7 @@
 
 # System architecure
 ## System architecture diagram
+![diagram](https://cloud.githubusercontent.com/assets/14276869/11619757/d5003078-9cee-11e5-82d9-a9c62641bf70.PNG)
 ## Communication of system components
 ## Class diagram
 ## Database diagram
